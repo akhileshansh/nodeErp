@@ -6,7 +6,8 @@ const classRoutes =
     require("./routes/class.routes");
     const sectionRoutes =
     require("./routes/section.routes");
-
+const studentRoutes =
+    require("./routes/student.routes");
 require("dotenv").config();
 
 const app = express();
@@ -42,5 +43,9 @@ app.use(
 app.use(
     "/api/v1/sections",
     sectionRoutes
+);
+app.use(
+    "/api/v1/students",
+    studentRoutes
 );
 module.exports = app;
